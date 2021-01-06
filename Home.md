@@ -6,13 +6,12 @@
 - [System requirements](#system-requirements)
 - [Installation](#installation)
 - [BMF guide](#bmf-guide)
-     - [Motif discovery](#motif-discovery)
-          -[Run BMF with multiple random initializations](#run-bmf-with-multiple-random-initializations)
-          -[Output file name](#output-file-name)
-          -[Input file formats](#input-file-formats)
-
-     - [Generating logo plots](#generating-logo-plots)
-     - [Predict binding to new sequences](#predict-binding-to-new-sequences)
+    * [Motif discovery](#motif-discovery)
+        + [Run BMF with multiple random initializations](#run-bmf-with-multiple-random-initializations)
+        + [Output file name](#output-file-name)
+        + [Input file formats](#input-file-formats)
+    * [Generating motif logo](#generating-motif-logo)
+    * [Predict binding to new sequences](#predict-binding-to-new-sequences)
 
 
 
@@ -126,9 +125,53 @@ TCCCTTCGCTAAGTAGGGACGCCTCGGGCGAGACAATAGC
 GAGGTGGGCTCGCGTACCTCACTTACACCATGCGCCTCAT
 ...
 ```
-**Note: ** The input sequences **should** be of equal lengths, and can only consist of the characters: A, C, G, T, U, and N. 
+**Note:** The input sequences **should** be of equal lengths, and can only consist of the characters: A, C, G, T, U, and N. 
 
-## Generating logo plots
+## Generating motif logo
+
+You can generate bmf logo plots, using the parameter files generated via `bmf` in the next step. To do so you need to call `bmf_logo` with the following parameters:
+
+```
+positional arguments:
+  parameter_prefix      path-to-bmf-param-file that specifies model parameters or
+                        when multiple parameters exist, their common root.
+
+optional arguments:
+  --motif_length MOTIF_LENGTH
+                        the length of each core in the bipartite motif
+                        Default value is 3.
+```
+
+Please note that `parameter_prefix` corresponds to `output_prefix` in the previous step. When multiple initializations were used, `bmf_logo` reads all and selects the best likelihood solution to generate the motif logo.
+
+The BMF logo plot is stored at `{parameter_prefix}_seqLogo.pdf & .png`.
+
 ## Predict binding to new sequences
+
+You can use the trained BMF model parameters to predict binding scores for new sequences. To do so you should run `bmf` with `--predict`. Here is a list of parameters that you can pass to `bmf` for predicting:
+
+```
+positional arguments:
+
+  sequences             path to test sequences.
+
+compulsory arguments:
+
+  --test
+
+  --model_parameters MODEL_PARAMETERS
+                        path to .txt file that specifies model parameters, 
+                        or the output_prefix used when training bmf.
+
+optional arguments:
+
+  --input_type {fasta,fastq,seq}
+                        format of input sequences. Can be "fasta", "fastq",
+                        or "seq". Default value is "fasta".
+
+  --motif_length MOTIF_LENGTH
+                        the length of each core in the bipartite motif.
+                        Default value is 3.
+```
 
 
