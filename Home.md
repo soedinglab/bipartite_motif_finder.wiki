@@ -5,8 +5,16 @@
 - [Summary](#summary)
 - [System requirements](#system-requirements)
 - [Installation](#installation)
-- [BMF guide](#bmf_guide)
-     - [Motif discovery](#motif_discovery)
+- [BMF guide](#bmf-guide)
+     - [Motif discovery](#motif-discovery)
+          -[Run BMF with multiple random initializations](#run-bmf-with-multiple-random-initializations)
+          -[Output file name](#output-file-name)
+          -[Input file formats](#input-file-formats)
+
+     - [Generating logo plots](#generating-logo-plots)
+     - [Predict binding to new sequences](#predict-binding-to-new-sequences)
+
+
 
 
 ## Summary
@@ -107,6 +115,18 @@ You can specify the output file name with `--output_prefix path-to-file/file-nam
    `path-to-file/file-name_cs{motif_length}_{i}.pdf & .png`
    * Model parameters `path-to-file/file-name_cs{motif_length}_{i}.txt`
 
+### Input file formats
+
+You can run BMF with traditional "[fasta](https://en.wikipedia.org/wiki/FASTA_format)" and "[fastq](https://en.wikipedia.org/wiki/FASTQ_format)" file formats. Additionally you can provide just the sequences in the following format which we refer to as "seq":
+
+```
+AGGCTCGGTTACGTGCAGGGCCTGATGTTCTTGATCTGTT
+CTTCCAAGGAAGCTTTGACTCACAGAAATGGTAAAGTCCA
+TCCCTTCGCTAAGTAGGGACGCCTCGGGCGAGACAATAGC
+GAGGTGGGCTCGCGTACCTCACTTACACCATGCGCCTCAT
+...
+```
+**Note: ** The input sequences **should** be of equal lengths, and can only consist of the characters: A, C, G, T, U, and N. 
 
 ## Generating logo plots
 ## Predict binding to new sequences
