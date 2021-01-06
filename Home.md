@@ -13,6 +13,8 @@
     * [Generating motif logo](#generating-motif-logo)
     * [Predict binding to new sequences](#predict-binding-to-new-sequences)
 
+- [License terms](#license-terms)
+
 
 
 
@@ -174,4 +176,12 @@ optional arguments:
                         Default value is 3.
 ```
 
+The binding score for each sequence is saved in the file `{model_parameters}.predictions`.
+**Note:** these values correspond to the summation of statistical weights over all possible configurations. Higher values correspond to a higher binding probability. Based on our thermodynamic model, these values can be converted to binding probabilities with the following formula:
 
+<img src="https://render.githubusercontent.com/render/math?math=p(\text{bound} |\x) = 1 - \frac{1}{Z(\x)}">
+
+
+## License terms
+
+The software is made available under the terms of the GNU General Public License v3.
