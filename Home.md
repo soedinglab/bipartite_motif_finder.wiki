@@ -12,7 +12,6 @@
         + [Input file formats](#input-file-formats)
     * [Generating motif logo](#generating-motif-logo)
     * [Predict binding to new sequences](#predict-binding-to-new-sequences)
-
 - [License terms](#license-terms)
 
 
