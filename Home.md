@@ -159,7 +159,7 @@ GAGGTGGGCTCGCGTACCTCACTTACACCATGCGCCTCAT
 
 ## Generating motif logo
 
-You can generate bmf logo plots, using the parameter files generated via `bmf` in the next step. To do so you need to call `bmf_logo` with the following parameters:
+You can generate bmf logo plots, using the parameter files generated via `bmf` in the previous step. To do so you need to call `bmf_logo` with the following parameters:
 
 ```
 positional arguments:
