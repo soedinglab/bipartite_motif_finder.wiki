@@ -124,7 +124,7 @@ optional arguments:
                         [Default:0.03]
 
   --batch_size BATCH_SIZE
-                        the number of sequences processed in each batch.
+                        the number of sequences processed in each batch of stochastic gradient descent.
                         [Default:512]
 
   --max_iterations MAX_ITERATIONS
