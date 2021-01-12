@@ -170,7 +170,7 @@ positional arguments:
 optional arguments:
   --motif_length MOTIF_LENGTH
                         the length of each core in the bipartite motif
-                        Default value is 3.
+                        [Default:3]
 ```
 
 Please note that `parameter_prefix` corresponds to `output_prefix` in the previous step. When multiple initializations were used, `bmf_logo` reads all and selects the best likelihood solution to generate the motif logo.
