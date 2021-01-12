@@ -105,33 +105,34 @@ optional arguments:
 
   --input_type {fasta,fastq,seq}
                         format of input sequences. Can be "fasta", "fastq",
-                        or "seq". Default value is "fasta".
+                        or "seq". [Default:"fasta"]
 
   --motif_length MOTIF_LENGTH
                         the length of each core in the bipartite motif.
-                        Default value is 3.
+                        [Default:3]
 
   --no_tries NO_TRIES   the number of times the program is run with random
                         initializations.
-                        Default value is 1000.
+                        [Default:5]
 
   --output_prefix OUTPUT_PREFIX
                         output file prefix. You can specify a directory e.g. 
                         "--output_prefix output_dir/my_prefix"
-                        Default value is "bipartite".
+                        [Default:"bipartite"]
 
   --var_thr VAR_THR     variability threshold condition to stop ADAM
+                        [Default:0.03]
 
   --batch_size BATCH_SIZE
                         the number of sequences processed in each batch.
-                        Default value is 512.
+                        [Default:512]
 
   --max_iterations MAX_ITERATIONS
                         max number of iterations before stopping ADAM.
-                        Default value is 1000.
+                        [Default:1000]
 
   --no_cores NO_CORES   the numbers of CPU cores used
-                        Default value is 4.
+                        [Default:4]
 ```
 ### Run BMF with multiple random initializations
 
@@ -197,11 +198,12 @@ optional arguments:
 
   --input_type {fasta,fastq,seq}
                         format of input sequences. Can be "fasta", "fastq",
-                        or "seq". Default value is "fasta".
+                        or "seq". 
+                        [Default:"fasta"]
 
   --motif_length MOTIF_LENGTH
                         the length of each core in the bipartite motif.
-                        Default value is 3.
+                        [Default:3]
 ```
 
 The binding score for each sequence is saved in the file `{model_parameters}.predictions`.
