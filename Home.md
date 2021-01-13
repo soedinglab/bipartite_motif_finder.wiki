@@ -136,11 +136,11 @@ optional arguments:
 ```
 ### Run BMF with multiple random initializations
 
-You can run BMF with with `n` random parameter initializations by specifying `--no_tries n`. Even though BMF is robust to parameter initializations in most cases, this ensures that the best likelihood model would be found. In our manuscript we run BMF with `--no_tries 5`. We develop the BMF workflow in a way that when multiple initializations are performed, the best likelihood solution will be used to generate the sequence logo and to predict binding.
+You can run BMF with with `n` random parameter initializations by specifying `--no_tries n`. Even though BMF is robust to parameter initializations, this ensures that the best likelihood model would be found. In our manuscript we run BMF with `--no_tries 5`. We develop the BMF workflow in a way that when multiple initializations are performed, the best likelihood solution will be used to generate the sequence logo and to predict binding.
 
 ### Output file name
 
-You can specify the output file name with `--output_prefix path-to-file/file-name`. BMF will generate the following outputs for each round of parameter initialization `i`:
+You can specify the output file name with `--output_prefix path-to-file/file-name`. BMF will generate the following outputs for each round of parameter initialization `i` (`i` is between 1 and `n` for `n` initializations):
    * Plots of parameter changes over iterations and training set ROC curve: 
    `path-to-file/file-name_cs{motif_length}_{i}.pdf & .png`
    * Model parameters `path-to-file/file-name_cs{motif_length}_{i}.txt`
