@@ -3,7 +3,6 @@
 
 ## Table of contents
 - [Summary](#summary)
-- [System requirements](#system-requirements)
 - [Installation](#installation)
     * [Requirements](#requirements)
     * [BMF installation](#bmf-installation)
@@ -31,13 +30,6 @@ BMF is also available as a webserver:
 
 <img src="https://bmf.soedinglab.org/static/img/bmf_summary.png" width="700">
 
-
-## System requirements
-
-  * BMF requires AVX2 extension capable processor. You can check if AVX2 is supported by executing `cat /proc/cpuinfo | grep avx2` on Linux and `sysctl -a | grep machdep.cpu.leaf7_features | grep AVX2` on MacOS).
-  * `python>3.6`
-  * `numpy`
-  * `cython`
 
 ## Installation
 
