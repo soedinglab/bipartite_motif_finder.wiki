@@ -28,7 +28,7 @@ BMF is also available as a webserver:
 * Link: [bmf.soedinglab.org](https://bmf.soedinglab.org)
 * Web server repository: [soedinglab/bmf-webserver](https://github.com/soedinglab/bmf-webserver)
 
-<img src="https://bmf.soedinglab.org/static/img/bmf_summary.png" width="700">
+<img src="https://bmf.soedinglab.org/static/img/bmf_summary.png" width="600">
 
 
 ## Installation
