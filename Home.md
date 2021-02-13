@@ -2,19 +2,19 @@
 
 
 ## Table of contents
-- [Summary](#summary)
-- [Installation](#installation)
+* [Summary](#summary)
+* [Installation](#installation)
     * [Requirements](#requirements)
     * [BMF installation](#bmf-installation)
-- [BMF guide](#bmf-guide)
+* [BMF guide](#bmf-guide)
     * [Motif discovery](#motif-discovery)
-        + [Run BMF with multiple random initializations](#run-bmf-with-multiple-random-initializations)
-        + [Output file name](#output-file-name)
-        + [Input file formats](#input-file-formats)
+        * [Run BMF with multiple random initializations](#run-bmf-with-multiple-random-initializations)
+        * [Output file name](#output-file-name)
+        * [Input file formats](#input-file-formats)
     * [Generating motif logo](#generating-motif-logo)
     * [Predict binding to new sequences](#predict-binding-to-new-sequences)
-- [Example workflow](#example-workflow)
-- [License terms](#license-terms)
+* [Example workflow](#example-workflow)
+* [License terms](#license-terms)
 
 
 
